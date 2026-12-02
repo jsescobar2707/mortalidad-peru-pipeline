@@ -106,7 +106,7 @@ pip install -r requirements.txt
 - [x] Estructura de carpetas, `.gitignore` y `requirements.txt`
 - [x] Extracción automatizada de SINADEF
 - [ ] Extracción de la población de INEI
-- [ ] Limpieza y validación de calidad de datos
+- [x] Limpieza y validación de calidad de datos
 - [ ] Modelo de datos y carga a la base de datos
 - [ ] Cálculo de tasas de mortalidad
 - [ ] Dashboard en Power BI
@@ -117,10 +117,11 @@ pip install -r requirements.txt
 
 ## ⚠️ Limitaciones
 
-_- Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. 2024 es un año incompleto y no se compara con años completos._
+_- Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. Los últimos días están incompletos (mayo de 2024 tiene solo 5 días y un ritmo diario menor al de abril), por lo que el análisis se limita hasta el 2024-04-30 y 2024 no se compara con años completos._
+_- 2017 muestra volúmenes mensuales menores que 2018-2019 (98,945 defunciones contra 112,709 y 114,869), lo que sugiere un registro menos completo en los primeros años. La línea base de exceso de mortalidad usa principalmente 2018-2019._
+_- Enero y febrero de 2020, antes de la llegada del COVID-19 al país, ya superan a los mismos meses de 2019 en cerca de 17 %. Parte de ese aumento puede deberse a cambios en el registro, por lo que el exceso de mortalidad depende de la línea base elegida._
 _- El código CIE-10 falta en alrededor del 20 % de los registros para la causa A (y en el 33 % para la causa B), por lo que parte del análisis de causas usa la descripción en texto._
 _- El campo de muerte violenta está vacío en el 95.6 % de los registros y no se interpreta como "muerte natural"._
-
 ---
 
 ## 👤 Autor
