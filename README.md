@@ -117,8 +117,9 @@ pip install -r requirements.txt
 
 ## ⚠️ Limitaciones
 
-_Se documentarán aquí: subregistro de defunciones, cambios en la codificación de causas, diferencias entre población proyectada y real, etc._
-_Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. Por eso 2024 es un año incompleto y no se compara con años completos._
+_- Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. 2024 es un año incompleto y no se compara con años completos._
+_- El código CIE-10 falta en alrededor del 20 % de los registros para la causa A (y en el 33 % para la causa B), por lo que parte del análisis de causas usa la descripción en texto._
+_- El campo de muerte violenta está vacío en el 95.6 % de los registros y no se interpreta como "muerte natural"._
 
 ---
 
