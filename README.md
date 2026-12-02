@@ -1,2 +1,126 @@
 # mortalidad-peru-pipeline
-Mortalidad en el Perú y su población actual
+
+Pipeline de datos de punta a punta para analizar la **mortalidad en el Perú y su relación con la población actual**: extracción automatizada de datos abiertos, limpieza, modelado en base de datos y visualización en Power BI.
+
+> 🚧 **Estado:** en desarrollo. Este README se actualiza a medida que avanza el proyecto.
+
+---
+
+## 🎯 Objetivo
+
+Cruzar los registros de defunciones del **MINSA (SINADEF)** con las proyecciones de población del **INEI** para calcular **tasas de mortalidad por 100 mil habitantes**, y no solo conteos absolutos, que permitan comparar regiones, grupos de edad y periodos de forma justa.
+
+### Preguntas que busca responder
+
+1. ¿Cómo ha evolucionado la mortalidad en el Perú en los últimos años?
+2. ¿Qué regiones tienen las tasas de mortalidad más altas y cómo difieren por sexo y grupo etario?
+3. ¿Cuál fue el exceso de mortalidad durante la pandemia respecto a años previos?
+4. ¿Cuáles son las principales causas de muerte y cómo cambian en el tiempo?
+
+> _Las preguntas pueden ajustarse según lo que muestren los datos._
+
+---
+
+## 🗂️ Fuentes de datos
+
+| Fuente | Contenido | Enlace |
+|---|---|---|
+| MINSA – SINADEF | Registro de defunciones | _Plataforma Nacional de Datos Abiertos (completar enlace exacto)_ |
+| INEI | Población proyectada por departamento, sexo y edad | _Completar enlace exacto_ |
+
+---
+
+## 🏗️ Arquitectura
+
+```
+ Fuentes abiertas        Extracción           Transformación        Almacenamiento         Visualización
+┌────────────────┐    ┌─────────────┐      ┌───────────────┐     ┌───────────────┐     ┌───────────────┐
+│ SINADEF (MINSA)│ →  │ Python      │  →   │ Limpieza y    │  →  │ Base de datos │  →  │ Power BI      │
+│ Población INEI │    │ (descarga)  │      │ validación    │     │ (modelo       │     │ (DAX, mapas,  │
+└────────────────┘    └─────────────┘      └───────────────┘     │  dimensional) │     │  dashboard)   │
+                                                                  └───────────────┘     └───────────────┘
+```
+
+_(Diagrama provisional; se reemplazará por uno definitivo.)_
+
+---
+
+## 🛠️ Stack tecnológico
+
+- **Python:** extracción, limpieza y carga (pandas, requests)
+- **SQL:** modelado y consultas analíticas _(motor por definir: PostgreSQL o SQL Server)_
+- **Power BI / DAX:** medidas y dashboard
+- **Automatización:** _por definir (GitHub Actions o n8n)_
+- **Control de versiones:** Git y GitHub
+
+---
+
+## 📁 Estructura del repositorio
+
+```
+mortalidad-peru-pipeline/
+├── data/
+│   ├── raw/            # datos descargados sin modificar (no se versionan)
+│   └── processed/      # datos limpios
+├── src/                # scripts de extracción, limpieza y carga
+├── sql/                # scripts de creación de tablas y vistas
+├── notebooks/          # exploración y análisis
+├── powerbi/            # archivo .pbix y capturas del dashboard
+├── docs/               # documentación adicional y diagramas
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 🚀 Cómo ejecutarlo
+
+> _Se completará cuando los scripts estén listos._
+
+```bash
+# 1. Clonar el repositorio
+git clone https://github.com/jsescobar2707/mortalidad-peru-pipeline.git
+cd mortalidad-peru-pipeline
+
+# 2. Crear entorno virtual e instalar dependencias
+python -m venv .venv
+source .venv/bin/activate        # En Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+
+# 3. Ejecutar el pipeline
+# python src/extract.py
+```
+
+---
+
+## 📊 Resultados
+
+> _Aquí irán las capturas del dashboard y los hallazgos principales una vez completado el análisis._
+
+---
+
+## 🧭 Roadmap
+
+- [x] Crear repositorio y definir alcance
+- [ ] Estructura de carpetas, `.gitignore` y `requirements.txt`
+- [ ] Extracción automatizada de SINADEF e INEI
+- [ ] Limpieza y validación de calidad de datos
+- [ ] Modelo de datos y carga a la base de datos
+- [ ] Cálculo de tasas de mortalidad
+- [ ] Dashboard en Power BI
+- [ ] Automatización de la actualización
+- [ ] Documentación final y hallazgos
+
+---
+
+## ⚠️ Limitaciones
+
+_Se documentarán aquí: subregistro de defunciones, cambios en la codificación de causas, diferencias entre población proyectada y real, etc._
+
+---
+
+## 👤 Autor
+
+**Jordan Escobar**, Data / BI Analyst
+[GitHub](https://github.com/jsescobar2707) · [Portafolio](https://jsescobar2707.github.io)
