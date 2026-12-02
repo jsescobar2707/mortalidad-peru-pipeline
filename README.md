@@ -25,8 +25,8 @@ Cruzar los registros de defunciones del **MINSA (SINADEF)** con las proyecciones
 
 | Fuente | Contenido | Enlace |
 |---|---|---|
-| MINSA – SINADEF | Registro de defunciones | _Plataforma Nacional de Datos Abiertos (completar enlace exacto)_ |
-| INEI | Población proyectada por departamento, sexo y edad | _Completar enlace exacto_ |
+| MINSA – SINADEF | Registro de defunciones | [Datos Abiertos – SINADEF](https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-de-fallecidos-del-sistema-inform%C3%A1tico-nacional-de-defunciones-sinadef-ministerio) |
+| INEI | Población proyectada por departamento, sexo y edad | [INEI – Población y Vivienda](https://m.inei.gob.pe/estadisticas/indice-tematico/poblacion-y-vivienda) |
 
 ---
 
