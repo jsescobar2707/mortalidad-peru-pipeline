@@ -119,19 +119,19 @@ pip install -r requirements.txt
 
 - Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. Los últimos días están incompletos (mayo de 2024 tiene solo 5 días y un ritmo diario menor al de abril), por lo que el análisis se limita hasta el 2024-04-30 y 2024 no se compara con años completos.
 
-- 2017 muestra volúmenes mensuales menores que 2018-2019 (98,945 defunciones contra 112,709 y 114,869), lo que sugiere un registro menos completo en los primeros años. La línea base de exceso de mortalidad usa principalmente 2018-2019.
+- _2017 muestra volúmenes mensuales menores que 2018-2019 (98,945 defunciones contra 112,709 y 114,869), lo que sugiere un registro menos completo en los primeros años. La línea base de exceso de mortalidad usa principalmente 2018-2019._
 
-- Enero y febrero de 2020, antes de la llegada del COVID-19 al país, ya superan a los mismos meses de 2019 en cerca de 17 %. Parte de ese aumento puede deberse a cambios en el registro, por lo que el exceso de mortalidad depende de la línea base elegida.
+- _Enero y febrero de 2020, antes de la llegada del COVID-19 al país, ya superan a los mismos meses de 2019 en cerca de 17 %. Parte de ese aumento puede deberse a cambios en el registro, por lo que el exceso de mortalidad depende de la línea base elegida._
 
-- El código CIE-10 falta en alrededor del 20 % de los registros para la causa A (y en el 33 % para la causa B), por lo que parte del análisis de causas usa la descripción en texto.
+- _El código CIE-10 falta en alrededor del 20 % de los registros para la causa A (y en el 33 % para la causa B), por lo que parte del análisis de causas usa la descripción en texto._
 
-- El campo de muerte violenta está vacío en el 95.6 % de los registros y no se interpreta como "muerte natural".
+- _El campo de muerte violenta está vacío en el 95.6 % de los registros y no se interpreta como "muerte natural"._
 
-- La población proviene de las proyecciones departamentales del INEI (Boletín Especial N° 25, 1995-2030), al 30 de junio de cada año. El INEI indica que las proyecciones de 2026 son provisionales hasta contar con los resultados definitivos del Censo 2025, por lo que las tasas podrían cambiar si se actualiza la serie.
+- _La población proviene de las proyecciones departamentales del INEI (Boletín Especial N° 25, 1995-2030), al 30 de junio de cada año. El INEI indica que las proyecciones de 2026 son provisionales hasta contar con los resultados definitivos del Censo 2025, por lo que las tasas podrían cambiar si se actualiza la serie._
 
-- La población se usa solo por departamento y sexo, sin edad. Las tasas por departamento son tasas crudas, no ajustadas por edad, por lo que los departamentos con población más envejecida tienden a mostrar tasas más altas.
+- _La población se usa solo por departamento y sexo, sin edad. Las tasas por departamento son tasas crudas, no ajustadas por edad, por lo que los departamentos con población más envejecida tienden a mostrar tasas más altas._
 
-- La tabla nacional de población por grupo de edad solo incluye los años 2000, 2005, 2010, 2015 y 2020-2026, así que no cubre 2017-2019 año por año.
+- _La tabla nacional de población por grupo de edad solo incluye los años 2000, 2005, 2010, 2015 y 2020-2026, así que no cubre 2017-2019 año por año._
 
 ---
 
