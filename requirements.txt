@@ -1,3 +1,6 @@
 pandas>=2.0
 requests>=2.31
 pyarrow
+beautifulsoup4
+openpyxl
+truststore
