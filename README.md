@@ -104,7 +104,8 @@ pip install -r requirements.txt
 
 - [x] Crear repositorio y definir alcance
 - [x] Estructura de carpetas, `.gitignore` y `requirements.txt`
-- [x] Extracción automatizada de SINADEF e INEI
+- [x] Extracción automatizada de SINADEF
+- [ ] Extracción de la población de INEI
 - [ ] Limpieza y validación de calidad de datos
 - [ ] Modelo de datos y carga a la base de datos
 - [ ] Cálculo de tasas de mortalidad
@@ -117,7 +118,7 @@ pip install -r requirements.txt
 ## ⚠️ Limitaciones
 
 _Se documentarán aquí: subregistro de defunciones, cambios en la codificación de causas, diferencias entre población proyectada y real, etc._
--Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. Por eso 2024 es un año incompleto y no se compara con años completos.
+_Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. Por eso 2024 es un año incompleto y no se compara con años completos._
 
 ---
 
