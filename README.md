@@ -107,8 +107,8 @@ pip install -r requirements.txt
 - [x] Extracción automatizada de SINADEF
 - [x] Extracción de la población de INEI
 - [x] Limpieza y validación de calidad de datos
-- [ ] Modelo de datos y carga a la base de datos
-- [ ] Cálculo de tasas de mortalidad
+- [x] Modelo de datos y carga a la base de datos
+- [x] Cálculo de tasas de mortalidad
 - [ ] Dashboard en Power BI
 - [ ] Automatización de la actualización
 - [ ] Documentación final y hallazgos
@@ -117,7 +117,7 @@ pip install -r requirements.txt
 
 ## ⚠️ Limitaciones
 
-- Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. Los últimos días están incompletos (mayo de 2024 tiene solo 5 días y un ritmo diario menor al de abril), por lo que el análisis se limita hasta el 2024-04-30 y 2024 no se compara con años completos.
+- _Los datos de SINADEF en datos abiertos cubren del 2017-01-01 al 2024-05-05, aunque la ficha del dataset indica una modificación posterior. Los últimos días están incompletos (mayo de 2024 tiene solo 5 días y un ritmo diario menor al de abril), por lo que el análisis se limita hasta el 2024-04-30 y 2024 no se compara con años completos._
 
 - _2017 muestra volúmenes mensuales menores que 2018-2019 (98,945 defunciones contra 112,709 y 114,869), lo que sugiere un registro menos completo en los primeros años. La línea base de exceso de mortalidad usa principalmente 2018-2019._
 
@@ -131,7 +131,7 @@ pip install -r requirements.txt
 
 - _La población se usa solo por departamento y sexo, sin edad. Las tasas por departamento son tasas crudas, no ajustadas por edad, por lo que los departamentos con población más envejecida tienden a mostrar tasas más altas._
 
-- _La tabla nacional de población por grupo de edad solo incluye los años 2000, 2005, 2010, 2015 y 2020-2026, así que no cubre 2017-2019 año por año._
+- _La tabla nacional de población por grupo de edad solo incluye los años 2000, 2005, 2010, 2015 y 2020-2026, así que no cubre 2017-2019 año por año._ 
 
 ---
 
